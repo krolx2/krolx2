@@ -1,16 +1,63 @@
-## Hi there 👋
+# Flutter / Mobile Engineer
 
-<!--
-**krolx2/krolx2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю мобильные приложения, Telegram Mini Apps и backend-сервисы.
 
-Here are some ideas to get you started:
+Фокус: быстрый запуск MVP, интеграция платежей, построение клиент-серверной архитектуры.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tech Stack
+
+**Mobile**
+- Flutter, Dart
+- REST API, WebSocket
+- Platform Channels (iOS / Android)
+
+**State Management**
+- Riverpod, BLoC, GetX
+
+**Backend**
+- Dart (Shelf, Dart Frog)
+- PostgreSQL, QuestDB
+
+**Integrations**
+- Telegram Bot API / Web Apps
+- Firebase, Appsflyer
+- Payment systems (YooKassa)
+
+---
+
+## Key Projects
+
+### Telegram Mini App (Education Platform)
+- Telegram bot + Web App
+- Subscription and payment system (YooKassa)
+- Backend on Dart (Shelf) + PostgreSQL
+- User validation and content access control
+- Designed for дальнейшего масштабирования
+
+---
+
+### Mobile Applications (Flutter)
+- Разработка приложений с нуля
+- Интеграция API и сторонних SDK
+- Кастомные UI-компоненты
+- Оптимизация производительности
+
+---
+
+### Backend Services
+- Разработка API и серверной логики
+- Валидация запросов (HMAC, Telegram initData)
+- Работа с PostgreSQL и high-load хранилищами
+
+---
+
+## Focus Areas
+
+- MVP development
+- Monetization (subscriptions, payments)
+- Telegram-based products
+- Mobile + Backend integration
+
+---
