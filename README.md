@@ -23,7 +23,7 @@
 **Integrations**
 - Telegram Bot API / Web Apps
 - Firebase, Appsflyer
-- Payment systems (YooKassa)
+- Payment systems
 
 ---
 
@@ -34,8 +34,6 @@
 - Subscription and payment system (YooKassa)
 - Backend on Dart (Shelf) + PostgreSQL
 - User validation and content access control
-- Designed for дальнейшего масштабирования
-
 ---
 
 ### Mobile Applications (Flutter)
